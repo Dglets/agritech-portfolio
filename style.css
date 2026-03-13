@@ -1,0 +1,221 @@
+/* ---------------- Reset ---------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  background: #f4f6f9;
+  color: #333;
+  transition: 0.3s;
+}
+
+a {
+  color: #1e3a8a;
+  text-decoration: none;
+}
+
+/* ---------------- Header ---------------- */
+header {
+  background: #0f172a;
+  color: white;
+  padding: 15px 0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 85%;
+  margin: auto;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 25px;
+}
+
+nav ul li a {
+  font-weight: bold;
+}
+
+#dark-mode-toggle {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* ---------------- Hero Section ---------------- */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+
+  /* Animated gradient background */
+  background: linear-gradient(135deg, #2563eb, #1e3a8a, #0ea5e9);
+  background-size: 400% 400%;
+  animation: gradientAnimation 15s ease infinite;
+}
+
+.hero h1 {
+  font-size: 4rem;
+  font-weight: 900;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+.hero p {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 8px rgba(0, 0, 0, 0.3);
+}
+
+.hero .btn {
+  background: white;
+  color: #1e3a8a;
+  padding: 12px 25px;
+  border-radius: 5px;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+.hero .btn:hover {
+  background: #2563eb;
+  color: white;
+}
+
+@keyframes gradientAnimation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ---------------- Sections ---------------- */
+section {
+  width: 85%;
+  margin: auto;
+  padding: 70px 0;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #1e3a8a;
+  text-align: center;
+}
+
+/* ---------------- Skill Bars ---------------- */
+.skill-bar {
+  margin-top: 30px;
+}
+
+.bar {
+  background: #ddd;
+  height: 10px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.progress {
+  height: 10px;
+  border-radius: 5px;
+}
+
+.web { width: 70%; background: #2563eb; }
+.cloud { width: 60%; background: #1e3a8a; }
+.devops { width: 50%; background: #0ea5e9; }
+
+/* ---------------- Cards ---------------- */
+.skill-grid,
+.project-grid,
+.github-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card,
+.project-card,
+.github-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover,
+.project-card:hover,
+.github-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.project-img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+/* ---------------- Footer ---------------- */
+footer {
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+/* ---------------- Dark Mode ---------------- */
+body {
+  line-height: 1.6;
+  color: #333;
+  background: linear-gradient(135deg, #f0f4f8, #e2e8f0, #d1d5db); /* soft gradient */
+  background-size: 400% 400%;
+  font-family: Arial, Helvetica, sans-serif;
+  transition: 0.3s;
+}
+
+/* Optional: subtle animated gradient for sophistication */
+@keyframes bodyGradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+body {
+  animation: bodyGradient 20s ease infinite;
+}
+
+/* ---------------- Responsive ---------------- */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 3rem;
+  }
+
+  .hero p {
+    font-size: 1.1rem;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  nav ul li { margin-left: 0; }
+}
